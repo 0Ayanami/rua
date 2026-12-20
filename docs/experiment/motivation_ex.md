@@ -159,7 +159,7 @@ B2: Free Skill Evolution
 | 其他超时与重试 | 环境启动 900 秒，模型请求 85 秒，模型重试 0 次，MCP 超时 10,800 秒 | 相同，环境准备与 Agent 运行分别计时 |
 | 工具与执行 | Direct，`tool_calling`，`parallel`，`background`，`per-resource` | 相同 |
 | 并行调用 | 模型并行工具调用开启，MCP 并行分发关闭 | 相同 |
-| 观察与感知 | `observation_profile=none`，`--no-sam3`，`--no-depth`，开启相机标定 | 相同，保留 RGB 观察和定位工具 |
+| 观察与感知 | `observation_profile=none`，`--no-sam3`，`--no-depth`，开启相机标定 | 开启sam3和depth预测模型 |
 | 机器人与步数 | 双臂 ARX X5，25 Hz，原生任务步数上限 | 相同，`general_pickup` 为 200 步 |
 | 任务与布局 | 原生任务指令及原版补充要求，显式布局和 SHA256，环境 seed 为 0 | 相同，按配对清单记录来源 seed、布局索引和哈希 |
 | B0 / B1 / B2 | B0 禁读禁写并移除技能访问要求，B1 只读 V0，B2 自主读写外部库 | 相同，本次仅运行 B0。冻结评测一律关闭写入 |
